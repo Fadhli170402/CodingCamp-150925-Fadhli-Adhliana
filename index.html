@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Web Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>My To-do List</h1>
+        
+        <div class="todo-form">
+            <h2>Add New Task</h2>
+            <form id="todoForm">
+                <div class="form-group">
+                    <label for="todoInput">Task:</label>
+                    <input type="text" id="todoInput" placeholder="Masukan Todo" required>
+                    <span class="error-message" id="todoError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateInput">Due Date:</label>
+                    <input type="date" id="dateInput" required>
+                    <span class="error-message" id="dateError"></span>
+                </div>
+
+                <button type="submit" class="btn-add">Add Task</button>
+            </form>
+        </div>
+        
+        <div class="filter-section">
+            <h2>Filter Task</h2>
+            <div class="filter-controls">
+                <select id="filterSelect">
+                    <option value="All">All Task</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+                <button id="clearCompleted" class="btn-clear">Clear</button>
+                 <!-- <button id="clearCompleted" class="btn-clear">Clear Completed</button> -->
+            </div>
+        </div>
+
+        <div class="todo-list">
+            <h2>Tasks</h2>
+            <ul id="todoItems">
+               
+            </ul>
+            <div id="emptyList" class="empty-list">
+                <p>No tasks yet. Add a task to get started!</p>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
